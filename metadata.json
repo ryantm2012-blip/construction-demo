@@ -1,0 +1,6 @@
+{
+  "name": "RYAFFAN — Construction & Home Improvement",
+  "description": "Professional residential construction, renovations, repairs, painting, plumbing, electrical, and roofing services. Request a quote online or via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
